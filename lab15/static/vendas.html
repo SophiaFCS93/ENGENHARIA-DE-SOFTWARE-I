@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Vendas</title>
+    <script src="vendas.js" defer></script>
+
+
+    <style>
+        td, th{
+            padding: 12px;
+        }
+
+        table{
+            border-collapse: collapse;
+        }
+
+        td, th{
+            border: 1px solid rgb(221, 221, 221);
+        }
+
+        tr:hover{
+            background-color: rgb(233, 233, 233);
+        }
+
+        .container{
+            width: 720px;
+            margin-inline: auto;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Sistema de Nota Fiscal</h1>
+        <a href="index.html">Comprar produtos</a>
+
+        <div class="venda">
+            <span></span>
+            <ul></ul>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Nota Fiscal Id</th>
+                    <th>Descricao</th>
+                    <th>Preço</th>
+                    <th>Quantidade</th>
+                </tr>
+            </thead>
+            <tbody>
+
+            </tbody>
+        </table>
+    </div>
+</body>
+
+</html>

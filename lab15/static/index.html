@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nota Fiscal</title>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <h1>Sistema de Nota Fiscal</h1>
+    <!-- Seção de Seleção de Produto -->
+    <div style="display: flex; gap: 12px;">
+        <div>
+            <label for="produto">Produto:</label>
+            <select id="produto" onchange="exibirPreco()"></select>
+        </div>
+        <!-- Campo de Exibição do Preço -->
+        <div>
+            <label for="preco">Preço:</label>
+            <input type="text" id="preco" readonly>
+        </div>
+    </div>
+    
+    <!-- Campo de Entrada para Quantidade -->
+    <div>
+        <label for="qtde">Quantidade:</label>
+        <input type="number" id="qtde" placeholder="Quantidade">
+    </div>
+    <!-- Botões para Adicionar Itens e Finalizar Compra -->
+    <div>
+        <button onclick="addItem()">Adicionar Item</button>
+        <button onclick="finalizarCompra()">Finalizar Compra</button>
+    </div>
+    <!-- Seção de Itens Adicionados -->
+    <h2>Itens da Nota</h2>
+    <div id="itens"></div>
+    <!-- Total da Compra -->
+    <h2 id="total">Total da Compra: R$ 0.00</h2>
+    <a href="vendas.html">Visualizar vendas</a>
+
+</body>
+
+</html>
